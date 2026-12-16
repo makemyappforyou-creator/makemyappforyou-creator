@@ -7,7 +7,7 @@ Brand: Make My App | makemyapp.ae
 <div align="center">
 
 <a href="https://makemyapp.ae/">
-  <img src="./assets/makemyapp_ae_cover.webp" width="100%" alt="Make My App — Making Apps, Fueling Growth" />
+  <img src="./makemyapp_ae_cover.webp" width="100%" alt="Make My App — Making Apps, Fueling Growth" />
 </a>
 
 # Hi, I'm Fakhir Ahmed Khan 👋
